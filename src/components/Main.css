@@ -1,0 +1,104 @@
+body{
+    border: 2px solid black;
+    height: 100vh;
+}
+label{
+    font-weight: 500;
+}
+#main{
+    display: flex;
+    justify-content: space-evenly;
+    margin: 20px;
+}
+#add{
+    width: 100px;
+    height: 30px;
+    margin: 10px;
+    background-color:green;
+    color: white;
+    cursor: pointer;
+}
+#add:hover{
+    background-color: lightgreen;
+    color:black;
+    /* border: 2px solid red */
+}
+#add:disabled{
+    color: white;
+    background-color: grey;
+}
+#del{
+    width: 100px;
+    height: 30px;
+    margin: 10px;
+    background-color:red;
+    color: white;
+    cursor: pointer;
+}
+input{
+    border: 1px solid grey;
+}
+.row th {
+    text-align: center; 
+    padding: 10px;      
+    font-weight: 500;
+    padding: 15px;
+    border: 3px solid green;
+}
+table{
+    border-collapse: collapse;
+}
+table ,tr,th,td{
+    border: 1px solid black;
+}
+#header{
+    text-align: center;
+    margin-bottom: 80px;
+    color: blue;
+}
+#list{
+    margin-top: 60px;
+    display: flex;
+    justify-content: center;
+}
+#table{
+    width:900px;
+}
+.row{
+    background-color:lightgreen;
+    /* border: 1px solid blue; */
+    color: black;
+    
+}
+#row1 td{
+    background-color: oklab(70.726% 0.17009 0.07228);
+    color: white;
+    text-align: center;
+    font-weight: 500;
+    padding:10px;
+    border: 3px solid red;
+}
+#del{
+    background-color:lightgreen;
+    color:black;
+    font-weight: 500;
+}
+#del:hover{
+    cursor: pointer;
+    background-color:white;
+    color:green;
+    border: 2px solid green;
+}
+#upd{
+    width: 100px;
+    height: 30px;
+    margin: 10px;
+    background-color:gold;
+    color: black;
+    cursor: pointer;
+}
+#upd:hover{
+    background-color:white;
+    border: 1px solid orange;
+    color: orange;
+}
